@@ -1,9 +1,49 @@
 {
   "planets": [
-    {"id":1,"name":"Venus","description":"A rocky world wrapped in thick clouds. Its dense atmosphere traps heat.","distanceFromSun":108.2,"temperature":462,"imageUrl":"","audioUrl":""},
-    {"id":2,"name":"Earth","description":"Our ocean covered home, the only world known to support life.","distanceFromSun":149.6,"temperature":15,"imageUrl":"","audioUrl":""},
-    {"id":3,"name":"Mars","description":"The red planet has iron rich soil, volcanoes and ancient river valleys.","distanceFromSun":227.9,"temperature":-65,"imageUrl":"","audioUrl":""},
-    {"id":4,"name":"Jupiter","description":"The largest planet is a gas giant with the enormous Great Red Spot storm.","distanceFromSun":778.3,"temperature":-110,"imageUrl":"","audioUrl":""},
-    {"id":5,"name":"Saturn","description":"A gas giant surrounded by brilliant rings made mostly of ice particles.","distanceFromSun":1426.7,"temperature":-140,"imageUrl":"","audioUrl":""}
+    {
+      "id": 1,
+      "name": "Venus",
+      "description": "A rocky world wrapped in thick clouds. Its dense atmosphere traps heat.",
+      "distanceFromSun": 108.2,
+      "temperature": 462,
+      "imageUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/images/1.png",
+      "audioUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/audio/1.wav"
+    },
+    {
+      "id": 2,
+      "name": "Earth",
+      "description": "Our ocean covered home, the only world known to support life.",
+      "distanceFromSun": 149.6,
+      "temperature": 15,
+      "imageUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/images/2.png",
+      "audioUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/audio/2.wav"
+    },
+    {
+      "id": 3,
+      "name": "Mars",
+      "description": "The red planet has iron rich soil, volcanoes and ancient river valleys.",
+      "distanceFromSun": 227.9,
+      "temperature": -65,
+      "imageUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/images/3.png",
+      "audioUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/audio/3.wav"
+    },
+    {
+      "id": 4,
+      "name": "Jupiter",
+      "description": "The largest planet is a gas giant with the enormous Great Red Spot storm.",
+      "distanceFromSun": 778.3,
+      "temperature": -110,
+      "imageUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/images/4.png",
+      "audioUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/audio/4.wav"
+    },
+    {
+      "id": 5,
+      "name": "Saturn",
+      "description": "A gas giant surrounded by brilliant rings made mostly of ice particles.",
+      "distanceFromSun": 1426.7,
+      "temperature": -140,
+      "imageUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/images/5.png",
+      "audioUrl": "https://raw.githubusercontent.com/nalhadad1-debug/solar-system-data/main/audio/5.wav"
+    }
   ]
 }
