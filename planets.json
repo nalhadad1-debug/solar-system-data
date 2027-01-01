@@ -1,0 +1,9 @@
+{
+  "planets": [
+    {"id":1,"name":"Venus","description":"A rocky world wrapped in thick clouds. Its dense atmosphere traps heat.","distanceFromSun":108.2,"temperature":462,"imageUrl":"","audioUrl":""},
+    {"id":2,"name":"Earth","description":"Our ocean covered home, the only world known to support life.","distanceFromSun":149.6,"temperature":15,"imageUrl":"","audioUrl":""},
+    {"id":3,"name":"Mars","description":"The red planet has iron rich soil, volcanoes and ancient river valleys.","distanceFromSun":227.9,"temperature":-65,"imageUrl":"","audioUrl":""},
+    {"id":4,"name":"Jupiter","description":"The largest planet is a gas giant with the enormous Great Red Spot storm.","distanceFromSun":778.3,"temperature":-110,"imageUrl":"","audioUrl":""},
+    {"id":5,"name":"Saturn","description":"A gas giant surrounded by brilliant rings made mostly of ice particles.","distanceFromSun":1426.7,"temperature":-140,"imageUrl":"","audioUrl":""}
+  ]
+}
